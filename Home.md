@@ -1,12 +1,16 @@
 Welcome to the PanelLibrary wiki!
 
-Planes for future updates:
+Planed library extensions:
 
-Support (ambient) lighting! Add a black background and set the opacity of panels, knobs (basically everything except leds and segment displays) between 0% and 100% depending on ambient (day-)light and dome light. 
-- Requirements: AM OpenGL - for opacity, BacklitSwitch-Class (rotary switch + led rotating with switch)
+* New class "BacklitSwitch" combining a rotary switch with a led that is rotated along with the switch.
+* New class "Slider" for throttles, flaps levers and the like.
 
-Create XFMC/UFMC Intruments
 
-Create panels for x737, Q400, Saab 340, KingAir C90/C300, Beech B58.
+Planed future panels:
 
-Convert CL300 / Q400 SASL code for displays to AM code.
+* X-FMC / UFMC (standalone) instrument
+* Full-HD "stand-alone" cockpits having all displays as well as FMC/OHP/Pedestal popups:
+  * Challenger 300 (ddenn)
+  * Boeing 737 NG (x737)
+  * Bombardier Q400 (FJS)
+  * Saab 340 (LES)
